@@ -1,0 +1,28 @@
+# Rutas locales específicas del usuario/equipo
+local.properties
+
+# Archivos y cachés de Gradle
+.gradle/
+gradle/configuration-cache/
+
+# Archivos de salida de compilación
+build/
+app/build/
+**/build/
+
+# Archivos de configuración de Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+
+# Capturas de pantalla y registros locales
+*.log
+capturas/
+*.png
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
