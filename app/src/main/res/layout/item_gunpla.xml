@@ -15,7 +15,7 @@
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:contentDescription="@null"
-            app:srcCompat="@drawable/ic_libro"
+
             app:tint="?attr/colorPrimary" />
 
         <LinearLayout
@@ -25,13 +25,13 @@
             android:layout_weight="1"
             android:orientation="vertical">
             <TextView
-                android:id="@+id/texto_titulo"
+                android:id="@+id/txModelo"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:textSize="18sp"
                 android:textStyle="bold" />
             <TextView
-                android:id="@+id/texto_autor"
+                android:id="@+id/txEscala"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:textSize="14sp" />

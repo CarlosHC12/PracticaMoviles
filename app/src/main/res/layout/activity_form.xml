@@ -73,7 +73,7 @@
                     android:layout_height="match_parent"
                     android:layout_weight="1"
                     android:backgroundTint="#BF2525"
-                    android:text="@string/btGuardar" />
+                    android:text="@string/btnGuardar" />
 
                 <Button
                     android:id="@+id/btnCancelar"
@@ -81,7 +81,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:backgroundTint="#BF2424"
-                    android:text="@string/btCancelar" />
+                    android:text="@string/btnCancelar" />
 
             </LinearLayout>
 

@@ -1,13 +1,22 @@
 <resources>
     <string name="app_name">APPTEST</string>
-    <string name="btGuardar">Guardar</string>
-    <string name="btCancelar">Cancelar</string>
+    <string name="btnGuardar">Guardar</string>
+    <string name="btnCancelar">Cancelar</string>
     <string name="edModelo">Modelo</string>
     <string name="ftEscala">Escala</string>
     <string name="tvGrado">Grado</string>
-    <string name="edBorrar">Borrar</string>
+    <string name="btn_Borrar">Borrar</string>
     <string name="btn_Borrar_Todos">Borrar todos</string>
     <string name="btn_Acerca_de">Acerca de</string>
-    <string name="añadir_gunpla">añadir</string>
+    <string name="btn_añadir_gunpla">añadir</string>
+    <string name="btn_confirmar_borrar_todos">¿Seguro que quieres borrar todos?</string>
+    <string name="btn_confirmar_borrar">¿Seguro que quieres borralo?</string>
+    <string name="gunplas_borrados">Gunplas borrados</string>
+    <string name="btn_Aceptar">Aceptar</string>
+    <string name="btn_Acerca_de_Coleccion">Colección de Gunpla v1.0</string>
+    <string name="lista_vacia">No hay Gunplas en la lista</string>
+    <string name="tv_Gunpla_Borrado">Gunpla borrado</string>
+    <string name="btnBorrar">Borrar</string>
+    <string name="btn_añdir">+</string>
 
 </resources>

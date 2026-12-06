@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">APPTEST</string>
-    <string name="btGuardar">Save</string>
-    <string name="btCancelar">Cancel</string>
+    <string name="btnGuardar">Save</string>
+    <string name="btnCancelar">Cancel</string>
     <string name="edModelo">Model</string>
     <string name="ftEscala">Scale</string>
     <string name="tvGrado">Degree</string>
-    <string name="edBorrar">Delete</string>
+    <string name="btn_Borrar">Delete</string>
     <string name="btn_Borrar_Todos">Delete all</string>
     <string name="btn_Acerca_de">About</string>
-    <string name="añadir_gunpla">Add gunpla</string>
+    <string name="btn_añadir_gunpla">Add gunpla</string>
+    <string name="btnBorrar">Delete</string>
+    <string name="btn_confirmar_borrar_todos">Are you sure you want to delete all of them?</string>
+    <string name="btn_confirmar_borrar">Are you sure you want to delete it?</string>
+    <string name="gunplas_borrados">Deleted gunplas</string>
+    <string name="btn_Aceptar">Ok</string>
+    <string name="btn_Acerca_de_Coleccion">Gunpla Collection v1.0</string>
+    <string name="lista_vacia">There are no gunplas on the list</string>
+    <string name="tv_Gunpla_Borrado">Deleted gunpla</string>
+    <string name="btn_añdir">+</string>
 </resources>

@@ -7,10 +7,9 @@ object ColeccionGunpla {
         Gunpla(3, "Veinte poemas de amor y una canción desesperada", 1.144f, "Poesía", "Papel")
     )
     private var ultimoId = gunplas.size
-// ...: las funciones, en la diapositiva siguiente
 
-    object Biblioteca {
-        // ...: `libros` y `ultimoId`, en la diapositiva anterior
+
+    object Fabrica {
         fun anadir(modelo: String, escala: Float, grado: String, serie: String) {
             ultimoId++
             gunplas.add(Gunpla(ultimoId, modelo, escala, grado, serie))
