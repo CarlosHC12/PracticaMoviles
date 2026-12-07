@@ -19,4 +19,14 @@
     <string name="lista_vacia">There are no gunplas on the list</string>
     <string name="tv_Gunpla_Borrado">Deleted gunpla</string>
     <string name="btn_añdir">+</string>
+    <string name="checkLeTengo">I have it in the collection</string>
+    <string name="checkArmado">I have it all set up for him</string>
+    <string name="htModelo">Model</string>
+    <string name="htSerie">Series</string>
+    <string name="GrupoEscala">Scale</string>
+    <string name="tvEscala">Scale</string>
+    <string name="escala_formato">Scale: 1/%1$d</string>
+    <string name="armado">Armed</string>
+    <string name="no_armado">No armed</string>
+
 </resources>

@@ -23,7 +23,7 @@ class GunplaAdapter(
     override fun onBindViewHolder(holder: GunplaViewHolder, position: Int) {
         val gunpla = gunplas[position]
         holder.binding.txModelo.text = gunpla.modelo
-        holder.binding.txEscala.text = String.format("%.2f", gunpla.escala)
+        holder.binding.txSerie.text =gunpla.serie
 
         holder.binding.root.setOnClickListener { alPulsar(gunpla) }
     }

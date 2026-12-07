@@ -34,9 +34,10 @@ class DetailsActivity : AppCompatActivity() {
             return
         }
         binding.txModelo.text = gunpla.modelo
-        binding.txEscala.text = String.format(Locale.getDefault(), "%.2f", gunpla.escala)
-        binding.txGrado.text = gunpla.grado
         binding.txSerie.text = gunpla.serie
+        binding.txGrado.text = gunpla.grado
+        binding.txEscala.text = getString(R.string.escala_formato, gunpla.escala.toInt())
+        binding.txArmado.text = getString(if (gunpla.armado) R.string.armado else R.string.no_armado)
 
         binding.btBorrar.setOnClickListener { confirmarBorrado(gunpla) }
     }

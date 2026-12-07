@@ -30,26 +30,29 @@ class FormActivity : AppCompatActivity() {
 
     private fun guardar() {
         val modelo = binding.edModelo.text.toString().trim()
-        val escala = binding.edEscala.text.toString().trim()
+        val serie = binding.edSerie.text.toString().trim()
 
         if (modelo.isEmpty()) {
             binding.edModelo.error = error_obligatorio
-            binding.edEscala.requestFocus()
+            binding.edSerie.requestFocus()
             return
         }
-        if (escala.isEmpty()) {
+        if (serie.isEmpty()) {
             binding.edModelo.error =  error_obligatorio
-            binding.edEscala.requestFocus()
+            binding.edSerie.requestFocus()
             return
         }
         val grado = binding.spinnerGrado.selectedItem.toString()
-        /*val formato = when (binding.grupoFormato.checkedRadioButtonId) {
-            R.id.radio_electronico -> getString(R.string.electronico)
-            R.id.radio_audiolibro -> getString(R.string.audiolibro)
-            else -> getString(R.string.papel)*/
 
+        val escala = when (binding.grupoEscala.checkedRadioButtonId) {
+            R.id.radio_1100 -> 100f
+            R.id.radio_160 -> 60f
+            else -> 144f
+        }
+        val armado = binding.checkLeTengo.isChecked
+
+        ColeccionGunpla.Fabrica.anadir(modelo,serie,grado,escala,armado)
+        Toast.makeText(this, "Gunpla guardado", Toast.LENGTH_SHORT).show()
+        finish()
     }
-    val leido = binding.checkLeido.isChecked
-
-
 }

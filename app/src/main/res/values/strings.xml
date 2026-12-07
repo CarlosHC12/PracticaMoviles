@@ -18,5 +18,19 @@
     <string name="tv_Gunpla_Borrado">Gunpla borrado</string>
     <string name="btnBorrar">Borrar</string>
     <string name="btn_añdir">+</string>
+    <string name="checkArmado">Le tengo armado</string>
+    <string name="htModelo">Modelo</string>
+    <string name="htSerie">Serie</string>
+    <string name="tvEscala">Escala</string>
+    <string name="escala_formato">Escala: 1/%1$d</string>
+    <string name="armado">Armado</string>
+    <string name="no_armado">Sin armar</string>
+    <string-array name="grados">
+        <item>HG</item>
+        <item>RG</item>
+        <item>MG</item>
+        <item>PG</item>
+        <item>FM</item>
+    </string-array>
 
 </resources>
